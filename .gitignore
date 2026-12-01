@@ -1,0 +1,16 @@
+# Environment and local configuration files
+.env
+.env.*
+
+# Uploaded client files (keep directory structure and .htaccess rules)
+uploads/profiles/*
+!uploads/profiles/.htaccess
+uploads/documents/*
+!uploads/documents/.htaccess
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

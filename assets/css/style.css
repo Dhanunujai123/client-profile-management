@@ -1,0 +1,141 @@
+/* Public Corporate Website Styles */
+:root {
+    --navy: #142B4A;
+    --navy-dark: #0e1f36;
+    --accent: #2563EB;
+    --accent-hover: #1d4ed8;
+    --light-bg: #F5F7FA;
+    --border-light: #e2e8f0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1e293b;
+}
+
+.text-navy {
+    color: var(--navy) !important;
+}
+
+.bg-navy {
+    background-color: var(--navy) !important;
+}
+
+.text-accent {
+    color: var(--accent) !important;
+}
+
+.text-accent-light {
+    color: #93c5fd !important;
+}
+
+.bg-accent {
+    background-color: var(--accent) !important;
+}
+
+.bg-light-corporate {
+    background-color: var(--light-bg) !important;
+}
+
+.shadow-sm-subtle {
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+.brand-logo-mark {
+    width: 36px;
+    height: 36px;
+    background-color: var(--navy);
+}
+
+.btn-primary-corporate {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.btn-primary-corporate:hover,
+.btn-primary-corporate:focus {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: #ffffff;
+}
+
+.btn-outline-navy {
+    border-color: var(--navy);
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.btn-outline-navy:hover {
+    background-color: var(--navy);
+    color: #ffffff;
+}
+
+.navbar .nav-link {
+    color: #334155;
+    padding: 0.5rem 0.85rem;
+    border-radius: 0.5rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--accent);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+}
+
+.step-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 0.65rem;
+    background-color: #eff6ff;
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 0.75rem;
+    background-color: #eff6ff;
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+.feature-card {
+    border: 1px solid var(--border-light) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(20, 43, 74, 0.08) !important;
+}
+
+.footer-corporate {
+    background-color: var(--navy);
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.hover-white:hover {
+    color: #ffffff !important;
+}

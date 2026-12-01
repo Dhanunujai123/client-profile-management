@@ -1,0 +1,189 @@
+/* Admin Dashboard Styles */
+:root {
+    --navy: #142B4A;
+    --accent: #2563EB;
+    --accent-hover: #1d4ed8;
+    --admin-bg: #F5F7FA;
+}
+
+.admin-body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--admin-bg);
+    color: #1e293b;
+    overflow-x: hidden;
+}
+
+.admin-login-bg {
+    background: linear-gradient(135deg, #142B4A 0%, #1e3a5f 100%);
+}
+
+.text-navy {
+    color: var(--navy) !important;
+}
+
+.bg-navy {
+    background-color: var(--navy) !important;
+}
+
+.bg-accent {
+    background-color: var(--accent) !important;
+}
+
+.text-accent {
+    color: var(--accent) !important;
+}
+
+.btn-primary-corporate {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+}
+
+.btn-primary-corporate:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: #ffffff;
+}
+
+.admin-wrapper {
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: clip;
+}
+
+.admin-sidebar {
+    width: 245px;
+    min-width: 245px;
+    background-color: var(--navy);
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    overflow-y: auto;
+    z-index: 1045;
+    transition: transform 0.25s ease;
+}
+
+.admin-main {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+}
+
+.brand-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 0.5rem;
+    background-color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 0.9rem;
+    border-radius: 0.5rem;
+    color: rgba(255, 255, 255, 0.78);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.sidebar-link:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+}
+
+.sidebar-link.active {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+.avatar-initials {
+    width: 38px;
+    height: 38px;
+    font-size: 0.8rem;
+}
+
+/* Status Badges: Green Approved, Orange Pending, Red Rejected */
+.badge-status-approved {
+    background-color: #dcfce7 !important;
+    color: #166534 !important;
+    border: 1px solid #bbf7d0 !important;
+    font-weight: 600;
+}
+
+.badge-status-pending {
+    background-color: #ffedd5 !important;
+    color: #9a3412 !important;
+    border: 1px solid #fed7aa !important;
+    font-weight: 600;
+}
+
+.badge-status-rejected {
+    background-color: #fee2e2 !important;
+    color: #991b1b !important;
+    border: 1px solid #fecaca !important;
+    font-weight: 600;
+}
+
+.status-inline-select {
+    width: auto;
+    min-width: 110px;
+    font-size: 0.78rem;
+    cursor: pointer;
+}
+
+/* Mobile Sidebar */
+@media (max-width: 991.98px) {
+    .admin-sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        transform: translateX(-100%);
+    }
+    .admin-sidebar.open {
+        transform: translateX(0);
+    }
+    .sidebar-backdrop {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.45);
+        z-index: 1040;
+    }
+    .sidebar-backdrop.show {
+        display: block;
+    }
+}
+
+/* Print Styles for Reports */
+@media print {
+    .admin-sidebar,
+    .admin-topbar,
+    .no-print,
+    .sidebar-backdrop {
+        display: none !important;
+    }
+    .admin-main {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    .card {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+    }
+}
