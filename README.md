@@ -94,6 +94,64 @@ profile-management/
 
 ---
 
+## How to Clone & Run on Another Computer
+
+Follow these step-by-step instructions to clone this repository from GitHub and run it locally on any Windows/macOS/Linux machine with XAMPP.
+
+### Prerequisites
+- **Git** installed ([Download Git](https://git-scm.com/downloads))
+- **XAMPP** installed with PHP 8+ and MySQL ([Download XAMPP](https://www.apachefriends.org/))
+
+### Step 1: Start XAMPP Services
+1. Open the **XAMPP Control Panel**.
+2. Click **Start** next to **Apache**.
+3. Click **Start** next to **MySQL**.
+4. Confirm both show a green **Running** status.
+
+### Step 2: Clone the Repository into `htdocs`
+Open **Command Prompt** or **PowerShell** and run:
+```bash
+cd C:\xampp\htdocs
+git clone https://github.com/<YOUR_USERNAME>/<YOUR_REPO_NAME>.git profile-management
+cd profile-management
+```
+*(Replace `<YOUR_USERNAME>` and `<YOUR_REPO_NAME>` with your GitHub username and repository name. On macOS/Linux XAMPP, clone into `/Applications/XAMPP/htdocs` or `/opt/lampp/htdocs`.)*
+
+### Step 3: Import the MySQL Database
+1. Open your browser and go to `http://localhost/phpmyadmin`.
+2. Click the **Import** tab at the top.
+3. Click **Choose File** and select:
+   `C:\xampp\htdocs\profile-management\database\profile_management.sql`
+4. Scroll down and click **Import** (or **Go**).
+5. Verify that the `profile_management` database now appears on the left sidebar with 5 tables: `admins`, `profiles`, `profile_services`, `profile_documents`, and `activity_logs`.
+
+### Step 4: Verify Database Connection Settings (Optional)
+- `config/database.php` works out of the box with default XAMPP settings:
+  - Host: `127.0.0.1`
+  - Port: `3306`
+  - Database: `profile_management`
+  - Username: `root`
+  - Password: `''` *(empty)*
+- If your MySQL uses a custom port, username, or password, set environment variables (`DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASS`) or update `config/database.php`.
+
+### Step 5: Create the First Admin Account
+For security, no default admin password is included in the repository. Create your first superadmin account using one of these methods:
+- **Option A (Browser — First-Time Setup)**:
+  1. Open `http://localhost/profile-management/scripts/create-admin.php` in your browser.
+  2. Enter a username, email, and strong password (minimum 8 characters), then submit.
+  3. Once the first admin is created, this setup page locks itself automatically.
+- **Option B (Command Line)**:
+  ```bash
+  php scripts/create-admin.php admin admin@example.com YourStrongPass123
+  ```
+
+### Step 6: Open and Use the Application
+- **Public Website**: `http://localhost/profile-management/index.php`
+- **Client Registration Form**: `http://localhost/profile-management/register.php`
+- **Admin Login Page**: `http://localhost/profile-management/admin/login.php`
+
+---
+
 ## Local Installation (XAMPP)
 
 1. **Install & Start XAMPP**:
