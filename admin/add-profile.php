@@ -2,6 +2,9 @@
 /**
  * Admin Add New Profile Page
  */
+/**
+ * Admin Add New Profile Page
+ */
 
 declare(strict_types=1);
 
