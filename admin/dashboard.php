@@ -25,6 +25,7 @@ $stats = [
 ];
 
 // Monthly registration counts for the last 6 months
+// Monthly registration counts for the last 6 months
 $monthlyStmt = $pdo->query(
     "SELECT DATE_FORMAT(created_at, '%Y-%m') AS ym, DATE_FORMAT(created_at, '%b %Y') AS label, COUNT(*) AS total
      FROM profiles
